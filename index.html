@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password & OTP Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Password & OTP Generator</h1>
+
+        <label for="length">Enter Length:</label>
+        <input type="number" id="length" placeholder="Enter length" min="4" value="6">
+
+        <div class="buttons">
+            <button onclick="generateOTP()">Generate OTP</button>
+            <button onclick="generatePassword()">Generate Password</button>
+        </div>
+
+        <div class="output">
+            <h3>Generated:</h3>
+            <p id="result">---</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
